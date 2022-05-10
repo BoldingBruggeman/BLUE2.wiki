@@ -25,6 +25,8 @@ In `<GETM-REWRITE-DIR>/install`, append `-DCMAKE_Fortran_COMPILER=<EXE>` to the 
 
 In `<GETM-REWRITE-DIR>/install`, append `-DFABM_ERSEM_BASE=<ERSEMDIR>` to the first cmake command (`cmake ${REPO_DIR}...`)
 
+If you want to use your own customized version of JRC biogeochemical models, you can point to your equivalent of `FABMDIR>/src/models/jrc` with `-DFABM_ERSEM_BASE=<JRCDIR>`, where `<JRCDIR>` is your custom directory.
+
 ## North Sea setup and NaNs
 
 In `<NORTH_SEA_SETUP_DIR>/gotmturb.nml`, change the value of `ubc_type` from 2 to 1.
