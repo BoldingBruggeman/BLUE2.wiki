@@ -21,6 +21,6 @@ The current install script contains bash-specific commands. To modify it for use
 
 In `<GETM-REWRITE-DIR>/install`, append `-DCMAKE_Fortran_COMPILER=<EXE>` to the first cmake command (`cmake ${REPO_DIR}/python`). Here, `<EXE>` is your Fortran compiler, e.g., `gfortran` or `ifort`. The former is needed if cmake tries to use `f95` as Fortran compiler. The latter is needed if you run on cluster where the Intel Fortran Compiler is available (and you want to use that).
 
-# To include ERSEM
+## To include ERSEM
 
 In `<GETM-REWRITE-DIR>/install`, append `-DFABM_ERSEM_BASE=<ERSEMDIR>` to the first cmake command (`cmake ${REPO_DIR}...`)
