@@ -30,3 +30,7 @@ If you want to use your own customized version of JRC biogeochemical models, you
 ## North Sea setup and NaNs
 
 In `<NORTH_SEA_SETUP_DIR>/gotmturb.nml`, change the value of `ubc_type` from 2 to 1.
+
+## MPI problems
+
+When you are setting getm-rewrite up on a cluster, you need to use the cluster's own MPI implementation (and possibly the cluster own Fortran compiler - see above). Therefore, you should not create the conda environment from `environment.yml`, but from `environment-min.yml`. To verify whether this has been done, try `which mpiexec` from the pygetm conda environment (after `conda activate pygetm`). If that command returns a path to mpiexec under the miniconda directory, your environment was _incorrectly_ set up with `environment.yml`. In that case, first delete the environment altogether (`conda env remove -n pygetm`), and then, from the getm-rewrite directory, set it up anew with `conda env create -f environment-min.yml`.
