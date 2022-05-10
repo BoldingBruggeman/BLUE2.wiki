@@ -16,3 +16,7 @@ The current install script contains bash-specific commands. To modify it for use
 * comment out the line `set -e` by adding a `#` in front.
 * For the lines that set variables `REPO_DIR` and `WORK_DIR`, add `set ` in front. 
 * For the line that sets `REPO_DIR`, replace the bash expression by the absolute path to the pygetm-rewrite directory, i.e., `set REPODIR=/path/to/getm-rewrite`
+
+## Specify which Fortran compiler to use
+
+In `<GETM-REWRITE-DIR>/install`, append `-DCMAKE_Fortran_COMPILER=<EXE>` to the first cmake command. Here, `<EXE>` is your Fortran compiler, e.g., `gfortran` or `ifort`. The former is needed if cmake tries to use `f95` as Fortran compiler. The latter is needed if you run on cluster where the Intel Fortran Compiler is available (and you want to use that).
