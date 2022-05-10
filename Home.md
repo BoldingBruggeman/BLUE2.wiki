@@ -24,3 +24,7 @@ In `<GETM-REWRITE-DIR>/install`, append `-DCMAKE_Fortran_COMPILER=<EXE>` to the 
 ## To include ERSEM
 
 In `<GETM-REWRITE-DIR>/install`, append `-DFABM_ERSEM_BASE=<ERSEMDIR>` to the first cmake command (`cmake ${REPO_DIR}...`)
+
+## North Sea setup and NaNs
+
+In `<NORTH_SEA_SETUP_DIR>/gotmturb.nml`, change the value of `ubc_type` from 2 to 1.
