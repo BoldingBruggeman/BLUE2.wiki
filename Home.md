@@ -14,7 +14,7 @@ First, note the previous section.
 
 The current install script contains bash-specific commands. To modify it for use with csh:
 * comment out the line `set -e` by adding a `#` in front.
-* For the lines that set variables `REPO_DIR` and `WORK_DIR`, add `set ` in front. 
+* For the lines that set variables `REPO_DIR` and `WORK_DIR`, add `set ` in front (note the space after `set`!) 
 * For the line that sets `REPO_DIR`, replace the bash expression by the absolute path to the pygetm-rewrite directory, i.e., `set REPODIR=/path/to/getm-rewrite`
 
 ## Specify which Fortran compiler to use
