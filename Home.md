@@ -21,9 +21,9 @@ The current install script contains bash-specific commands. To modify it for use
 
 In `<GETM-REWRITE-DIR>/install`, append `-DCMAKE_Fortran_COMPILER=<EXE>` to the first cmake command (`cmake ${REPO_DIR}/python`). Here, `<EXE>` is your Fortran compiler, e.g., `gfortran` or `ifort`. The former is needed if cmake tries to use `f95` as Fortran compiler. The latter is needed if you run on cluster where the Intel Fortran compiler is available (and you want to use that).
 
-## Compilation issues with gortran 8.x
+## Compilation issues with gfortran 8.x
 
-GFortran 8.x has a bug in its support for the Fortran `CONTIGUOUS` statement. To work around this, [add `-DFABM_USE_DO_CONCURRENT=OFF`](/fabm-model/fabm/wiki/Building-and-installing#supported-compilers) to the first cmake command (`cmake ${REPO_DIR}...`) in `<GETM-REWRITE-DIR>/install`.
+GFortran 8.x has a bug in its support for the `CONTIGUOUS` statement. To work around this, [add `-DFABM_USE_DO_CONCURRENT=OFF`](/fabm-model/fabm/wiki/Building-and-installing#supported-compilers) to the first cmake command (`cmake ${REPO_DIR}...`) in `<GETM-REWRITE-DIR>/install`.
 
 ## To include ERSEM or other custom biogeochemical models
 
