@@ -19,13 +19,13 @@ The current install script contains bash-specific commands. To modify it for use
 
 ## Specify which Fortran compiler to use
 
-In `<GETM-REWRITE-DIR>/install`, append `-DCMAKE_Fortran_COMPILER=<EXE>` to the first cmake command (`cmake ${REPO_DIR}/python`). Here, `<EXE>` is your Fortran compiler, e.g., `gfortran` or `ifort`. The former is needed if cmake tries to use `f95` as Fortran compiler. The latter is needed if you run on cluster where the Intel Fortran Compiler is available (and you want to use that).
+In `<GETM-REWRITE-DIR>/install`, append `-DCMAKE_Fortran_COMPILER=<EXE>` to the first cmake command (`cmake ${REPO_DIR}/python`). Here, `<EXE>` is your Fortran compiler, e.g., `gfortran` or `ifort`. The former is needed if cmake tries to use `f95` as Fortran compiler. The latter is needed if you run on cluster where the Intel Fortran compiler is available (and you want to use that).
 
 ## To include ERSEM or other custom biogeochemical models
 
 In `<GETM-REWRITE-DIR>/install`, append `-DFABM_ERSEM_BASE=<ERSEMDIR>` to the first cmake command (`cmake ${REPO_DIR}...`)
 
-If you want to use your own customized version of JRC biogeochemical models, you can point to your equivalent of `<FABMDIR>/src/models/jrc` with `-DFABM_ERSEM_BASE=<JRCDIR>`, where `<JRCDIR>` is your custom directory.
+If you want to use your own customized version of JRC biogeochemical models, you can point to your equivalent of `<FABMDIR>/src/models/jrc` with `-DFABM_JRC_BASE=<JRCDIR>`, where `<JRCDIR>` is your custom directory.
 
 ## North Sea setup and NaNs
 
