@@ -23,7 +23,7 @@ In `<GETM-REWRITE-DIR>/install`, append `-DCMAKE_Fortran_COMPILER=<EXE>` to the 
 
 ## Compilation issues with gfortran 8.x
 
-GFortran 8.x has a bug in its support for the `CONTIGUOUS` statement. To work around this, [add `-DFABM_USE_DO_CONCURRENT=OFF`](/fabm-model/fabm/wiki/Building-and-installing#supported-compilers) to the first cmake command (`cmake ${REPO_DIR}...`) in `<GETM-REWRITE-DIR>/install`.
+GFortran 8.x has a bug in its support for the `CONTIGUOUS` statement. To work around this, add `-DFABM_USE_DO_CONCURRENT=OFF` to the first cmake command (`cmake ${REPO_DIR}...`) in `<GETM-REWRITE-DIR>/install`, as described [on the FABM wiki](/fabm-model/fabm/wiki/Building-and-installing#supported-compilers).
 
 ## To include ERSEM or other custom biogeochemical models
 
