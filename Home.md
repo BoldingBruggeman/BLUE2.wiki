@@ -29,7 +29,7 @@ GFortran 8.x has a bug in its support for the `CONTIGUOUS` statement. To work ar
 
 In `<GETM-REWRITE-DIR>/install`, append `-DFABM_ERSEM_BASE=<ERSEMDIR>` to the first cmake command (`cmake ${REPO_DIR}...`)
 
-If you want to use your own customized version of JRC biogeochemical models, you can point to your equivalent of `<FABMDIR>/src/models/jrc` with `-DFABM_JRC_BASE=<JRCDIR>`, where `<JRCDIR>` is your custom directory.
+If you want to use your own customized version of JRC biogeochemical models (e.g., medergom, bsem), you can point to your equivalent of `<FABMDIR>/src/models/jrc` with `-DFABM_JRC_BASE=<JRCDIR>`, where `<JRCDIR>` is your custom directory.
 
 ## North Sea setup and NaNs
 
